@@ -36,10 +36,9 @@ This makes it easy to see how clusters form.
 
 ## How to Run
 1. Clone this repository:
-   ```bash
-   git clone https://github.com/you/fitness-tracker-clustering.git
-   cd fitness-tracker-clustering
-
+   ```
+   git clone https://github.com/Saint-Fiston/fitness-tracker.git
+   ```
 2. Install required libraries:
    ```
    pip install numpy matplotlib scikit-learn
